@@ -9,7 +9,7 @@ a.social {
   background-clip: initial;
 
   &[aria-label="tiktok"] {
-    --bg-image: url(../assets/icons/tiktok.svg);
+    --bg-img: url(../assets/icons/tiktok.svg);
 
     &:hover {
       --bg-img: url(../assets/icons/tiktok-hover.svg);
@@ -17,7 +17,7 @@ a.social {
   }
 
   &[aria-label="instagram"] {
-    --bg-image: url(../assets/icons/instagram.svg);
+    --bg-img: url(../assets/icons/instagram.svg);
 
     &:hover {
       --bg-img: url(../assets/icons/instagram-hover.svg);
@@ -25,7 +25,7 @@ a.social {
   }
 
   &[aria-label="twitter"] {
-    --bg-image: url(../assets/icons/twitter.svg);
+    --bg-img: url(../assets/icons/twitter.svg);
 
     &:hover {
       --bg-img: url(../assets/icons/twitter-hover.svg);
@@ -33,8 +33,7 @@ a.social {
   }
 
   &[aria-label="discord"] {
-    --bg-image: url(../assets/icons/discord.svg);
-
+    --bg-img: url(../assets/icons/discord.svg);
     &:hover {
       --bg-img: url(../assets/icons/discord-hover.svg);
     }
